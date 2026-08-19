@@ -1,3 +1,4 @@
+import 'dart:convert';
 import 'dart:ffi';
 
 void main() {
@@ -13,6 +14,7 @@ void main() {
 
   List<int> var_name5 = List<int>.generate(10, (index) => index * 2);
 
+  print("generate: $var_name5");
   print(var_name5[2]);
 
   Set<int> uniqueNumber = {1, 2, 3, 2, 3, 2, 1, 4, 5};
@@ -115,4 +117,29 @@ void main() {
     print("$index : $rune(${String.fromCharCode(rune)})");
     index++;
   }
+
+  String? name;
+  int? age;
+
+  name = "Alpha";
+  age = null;
+
+  print(name ?? "Unknown Name");
+  print(age ?? "No age.");
+
+  int? length = name.length;
+  print(length ?? "No name length");
+
+  int current_price = 1500;
+  int current_price2 = 1800;
+
+  int differenceValue = (current_price - current_price2).abs();
+  print("ကွာခြားသော ငွေပမာဏမှာ $differenceValue ကျပ်ဖြစ်သည်။");
+
+  var fName = "Win";
+  // String lName = "${fName} Thu Aung";
+  String lName = "$fName Thu Aung\n";
+
+  print(lName);
+  print(fName + "\n" + lName);
 }
