@@ -1,4 +1,3 @@
-import 'dart:math';
 
 void main() {
   var coffee = ['ice', "green", "americano", "lemon"];
