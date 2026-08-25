@@ -53,7 +53,4 @@ void main() {
   var app2 = AppManager(PostgreSQL());
   app2.startApp();
 
-
-
-
 }
