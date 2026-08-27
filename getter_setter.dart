@@ -1,19 +1,24 @@
 class Product {
   String _productName;
   double _price;
-  Product({required String name, required double price}):_productName = name,  _price = price;
+  Product({required String name, required double price})
+    : _productName = name,
+      _price = price;
 
   String get name {
     return _productName;
   }
 
   void set name(String value) {
+    if (value.trim().isEmpty) {
+      throw ArgumentError("Please add a correct name.");
+    }
     _productName = value;
   }
 
   double get price => _price;
 
-  get tax => _price * 1.05;
+  double get tax => _price * 1.05;
 
   set price(double value) {
     if (value <= 0) {
