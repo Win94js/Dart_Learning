@@ -40,7 +40,7 @@ Function makeMultiplier(int multiplier) {
 }
 
 Future<String> fetchUserData() async {
-  await Future.delayed(Duration(seconds: 3));
+  await Future.delayed(Duration(seconds: 10));
   return "User:Admin";
 }
 

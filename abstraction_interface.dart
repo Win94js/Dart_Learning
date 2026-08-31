@@ -1,3 +1,13 @@
+// abstract keyword ထည့်ထားခြင်းဟာ-
+
+// "ဒီ Class မှာ Body မပါတဲ့ Method တွေ (Abstract Methods) ရှိနိုင်တယ်" လို့ Compiler ကို ကြိုပြောထားတာ ဖြစ်ပါတယ်။
+
+// "ဒီ Class ကို ဘယ်သူမှ Object တိုက်ရိုက် မဆောက်ရဘူး (Cannot instantiate)" ဆိုပြီး လုံခြုံရေးအရ တားမြစ် (Force) လုပ်ထားတာ ဖြစ်ပါတယ်။
+
+// ဒါကြောင့် Parent Class တွေမှာ ကိုယ်ပိုင် Logic အပြည့်အစုံ မရှိဘဲ သားသမီး (Child Classes) တွေကသာ မဖြစ်မနေ ကိုယ်ပိုင် Logic တွေ ပြန်ဖြည့်ရေးရမယ့် အခြေအနေမျိုးဆိုရင် abstract ကို မဖြစ်မနေ သုံးပေးရခြင်း ဖြစ်ပါတယ်။
+
+// DatabaseService ဆိုတာ ဘုံသတ်မှတ်ချက် (Blueprint) သက်သက်သာ ဖြစ်ပြီး၊ တကယ်တမ်း ချိတ်ဆက်ရမှာက MySQL တို့ PostgreSQL တို့ ဖြစ်ပါတယ်။ ဒါကြောင့် DatabaseService ကြီးကို တိုက်ရိုက် Object ဆောက်ပြီး connect() ခေါ်လိုက်ရင် ဘယ် Database ကို ချိတ်ရမှန်းမသိဘဲ အဓိပ္ပာယ်မဲ့သွားပါလိမ့်မယ်။
+
 abstract class DatabaseService {
   void connect(); // void connect(){} ဆိုပြီး {} body မပါလို့ implement လုပ်တဲ့ ကောင်က override လုပ်ဖို့လို / Abstract Method
   void disconnect();

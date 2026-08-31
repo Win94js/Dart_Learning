@@ -1,4 +1,3 @@
-
 enum OrderStatus { pending, processing, shipped, delivered, cancelled }
 
 enum TankType {
@@ -39,7 +38,14 @@ void main() {
   print(myTank.minGallon);
   print(myTank.isBigTank());
 
+  // API တွေ၊ Database တွေကနေ Data လှမ်းယူတဲ့အခါ .values.byName("delivered") ကို သုံးတာ ကောင်းပေမယ့်၊ တကယ်လို့ စာလုံးပေါင်း မှားလာခဲ့ရင် (ဥပမာ - byName("Deliver") လို့ "ed" ကျန်ခဲ့ရင်) App က Error တက်သွားပါမယ်။
   OrderStatus status2 = OrderStatus.values.byName("delivered");
+  OrderStatus? status = OrderStatus.values.asNameMap()["deliver"];
   print(status2 == OrderStatus.delivered);
   print(status2.name.toUpperCase());
+  print(status == OrderStatus.delivered);
+
+  // order status က null ဖြစ်နေနိုင်တဲ့ အတွက် null safety ခံပြီးခေါ်သင့်
+  print(status?.name?.toUpperCase()); // checking null or not
+  print(status?.name.toUpperCase() ?? "Unkown"); // default name
 }
