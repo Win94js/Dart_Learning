@@ -46,6 +46,6 @@ void main() {
   print(status == OrderStatus.delivered);
 
   // order status က null ဖြစ်နေနိုင်တဲ့ အတွက် null safety ခံပြီးခေါ်သင့်
-  print(status?.name?.toUpperCase()); // checking null or not
+  print(status?.name.toUpperCase()); // checking null or not
   print(status?.name.toUpperCase() ?? "Unkown"); // default name
 }
